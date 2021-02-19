@@ -1,1 +1,2 @@
-Welcome to the ProtocolMaster wiki!
+# Technical Documentation
+Coming soon.
